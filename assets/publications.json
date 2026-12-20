@@ -19,9 +19,13 @@
       {
         "label": "AVY.pdf",
         "url": "AVY.pdf"
+      },
+      {
+        "label": "Lean 4 formalization",
+        "url": "https://github.com/makmanx/makmanx.github.io/tree/master/formalizations/pharmonic-poly"
       }
     ],
-    "abstract": "Let $n\\geq 2$, $1<p<\\infty$ and $p\\ne 2$. We prove that every real $p$-harmonic polynomial in $\\mathbb{R}^n$ is affine. It follows that a nonconstant real analytic $p$-harmonic function on a domain in $\\mathbb{R}^n$ has no critical points. To prove these results we classify the nonzero real homogeneous polynomials $u$ of degree $m\\geq 2$ for which $|\\nabla u|^2$ divides $\\nabla u\\cdot D^2u\\,\\nabla u$. After an orthogonal change of coordinates, each such polynomial is a constant multiple of $x_1^m$ or, for $m$ even, of $(x_1^2+\\cdots+x_r^2)^{m/2}$ with $2\\leq r\\leq n$."
+    "abstract": "Let $n\\geq 2$, $1<p<\\infty$, and $p\\ne 2$. We prove that every real $p$-harmonic polynomial in $\\mathbb{R}^n$ is affine. It follows that a nonconstant real analytic $p$-harmonic function on a domain in $\\mathbb{R}^n$ has no critical points. To prove these results, we classify all nonzero real homogeneous polynomials $u$ of degree $m\\geq 2$ for which $|\\nabla u|^2$ divides $\\nabla u\\cdot D^2u\\,\\nabla u$. After an orthogonal change of coordinates, each such polynomial is a nonzero constant multiple of $x_1^m$ or, when $m$ is even, of $(x_1^2+\\cdots+x_r^2)^{m/2}$ with $2\\leq r\\leq n$. We also classify all nonhomogeneous real polynomials with radial highest homogeneous term that satisfy this divisibility condition, showing that they are radial about some point. Finally, we characterize polynomial solutions of the Dirichlet problem $-\\operatorname{div}(|\\nabla u|^{p-2}\\nabla u)=f$ in a bounded domain $\\Omega\\subset\\mathbb{R}^n$ with connected boundary, where $f$ is a positive polynomial in $\\Omega$. Without assuming boundary regularity, we show that a real polynomial solution exists if and only if $\\Omega$ is a ball, $f$ is radial about its center, and $p=2k/(2k-1)$ for an integer $k\\geq 2$. Moreover, the solution is unique and radial about the center."
   },
   {
     "id": "paper-22",
