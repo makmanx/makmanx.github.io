@@ -1,0 +1,158 @@
+paper:
+  title: "Lewis's conjecture on p-harmonic polynomials"
+  authors:
+    - "Murat Akman"
+    - "Andrew Vogel"
+    - "Özcan Yazıcı"
+  source_tex: "AVY_Dec20.tex"
+
+toolchain:
+  lean: "leanprover/lean4:v4.36.0"
+  dependencies:
+    mathlib: "leanprover-community/mathlib4@v4.36.0"
+  build_policy:
+    warn_sorry: true
+    warning_as_error: true
+    auto_implicit: false
+    relaxed_auto_implicit: false
+
+axiom_policy:
+  sorry_count: 0
+  custom_axioms: 0
+  allowed_axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+declarations:
+  - lean: "PHarmonicPoly.theoremA_iff"
+    latex_ref: "Theorem A (thm:main)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "Two-sided classification of nonzero real homogeneous polynomials u of degree m >= 2 with G(u) | q(u) into A x_1^m or A (x_1^2 + ... + x_r^2)^{m/2} after an orthogonal change of coordinates."
+
+  - lean: "PHarmonicPoly.p_harmonic_polynomial_affine"
+    latex_ref: "Corollary 1.7 (cor:p, algebraic identity)"
+    module: "LewisContact.lean"
+    status: "proved_zero_axioms"
+    summary: "Every real polynomial satisfying F_p(u) = 0 on R^n (1 < p < inf, p != 2) is affine."
+
+  - lean: "PHarmonicPoly.corollary_p_weak"
+    latex_ref: "Corollary 1.7 (cor:p, weak solutions)"
+    module: "PHarmonicPoly/WeakPHarmonic.lean"
+    status: "proved_zero_axioms"
+    summary: "Every real polynomial that is weakly p-harmonic on a nonempty open subset of R^n (n >= 2, 1 < p < inf, p != 2) is affine."
+
+  - lean: "PHarmonicPoly.corollary_p_homogeneous"
+    latex_ref: "Corollary 1.7 (cor:p, homogeneous)"
+    module: "PHarmonicPoly/WeakPHarmonic.lean"
+    status: "proved_zero_axioms"
+    summary: "Every real homogeneous p-harmonic polynomial of degree at least 2 vanishes identically."
+
+  - lean: "PHarmonicPoly.corollary_smooth_infinite_order"
+    latex_ref: "Corollary 1.8 (cor:analytic, smooth part)"
+    module: "PHarmonicPoly/WeakPHarmonic.lean"
+    status: "proved_zero_axioms"
+    summary: "If u is smooth and weakly p-harmonic on an open set and nabla u(x_0) = 0, then u - u(x_0) vanishes to infinite order at x_0."
+
+  - lean: "PHarmonicPoly.corollary_analytic_no_critical_points"
+    latex_ref: "Conjecture 1.1 (conj:lewis) & Corollary 1.8 (cor:analytic)"
+    module: "PHarmonicPoly/WeakPHarmonic.lean"
+    status: "proved_zero_axioms"
+    summary: "Every nonconstant real analytic weakly p-harmonic function on a domain in R^n (n >= 2, 1 < p < inf, p != 2) has no critical points."
+
+  - lean: "PHarmonicPoly.remark_sharpness_a"
+    latex_ref: "Remark 1.9(a) (rem:sharpness)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "For p = 2, u = x_1 x_2 is harmonic with G = x_1^2 + x_2^2 not dividing q = 2 x_1 x_2."
+
+  - lean: "PHarmonicPoly.remark_sharpness_b"
+    latex_ref: "Remark 1.9(b) (rem:sharpness)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "For p = 1, A x_1^m satisfies F_1(u) = 0 for all m >= 2."
+
+  - lean: "PHarmonicPoly.remark_sharpness_c"
+    latex_ref: "Remark 1.9(c) (rem:sharpness)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "A (x_1^2 + ... + x_r^2)^k satisfies F_p(u) = 0 iff p = 1 - (r - 1)/(2k - 1)."
+
+  - lean: "PHarmonicPoly.remark_sharpness_d"
+    latex_ref: "Remark 1.9(d) (rem:sharpness)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "Complex polynomial u = (x_1 + i x_2)^{m-1} x_3 satisfies G = (x_1 + i x_2)^{2m-2}, q = 0, Delta u = 0, F_p(u) = 0 for all p in C, showing Lemma 3.3 can fail without real coefficients."
+
+  - lean: "PHarmonicPoly.lemma_null_frame"
+    latex_ref: "Lemma 2.4 (lem:frame)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "Two linearly independent orthogonal null vectors in C^n force n >= 4 and extend to a dual null frame with direct-sum decomposition."
+
+  - lean: "PHarmonicPoly.remark_distance_plane"
+    latex_ref: "Remark 3.4 (rem:distance, r = 1)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "Distance identity m^2 u^2 = G(u) x_1^2 for A x_1^m."
+
+  - lean: "PHarmonicPoly.remark_distance_radial"
+    latex_ref: "Remark 3.4 (rem:distance, 2 <= r <= n)"
+    module: "PHarmonicPoly/TheoremA.lean"
+    status: "proved_zero_axioms"
+    summary: "Distance identity (2k)^2 u^2 = G(u) (x_1^2 + ... + x_r^2) for A (x_1^2 + ... + x_r^2)^k."
+
+  - lean: "PHarmonicPoly.corollary_taylor"
+    latex_ref: "Corollary 4.1 (cor:taylor)"
+    module: "PHarmonicPoly/TaylorEikonal.lean"
+    status: "proved_zero_axioms"
+    summary: "Classification of the first nonzero Taylor polynomial P_m of a C^m function when Delta_inf^N u(x_0 + x) = T(x) + o(|x|^{m-2})."
+
+  - lean: "PHarmonicPoly.example_eikonal_classification"
+    latex_ref: "Example 4.2 (ex:eikonal, Part 1)"
+    module: "PHarmonicPoly/TaylorEikonal.lean"
+    status: "proved_zero_axioms"
+    summary: "A homogeneous eikonal polynomial admitting the Corollary 4.1 polynomial approximation at 0 equals +-|x|^m with m even."
+
+  - lean: "PHarmonicPoly.example_eikonal_converse"
+    latex_ref: "Example 4.2 (ex:eikonal, Part 1 converse)"
+    module: "PHarmonicPoly/TaylorEikonal.lean"
+    status: "proved_zero_axioms"
+    summary: "Both +-|x|^{2k} satisfy the eikonal equation and have polynomial normalized infinity Laplacian."
+
+  - lean: "PHarmonicPoly.example_eikonal_sharpness"
+    latex_ref: "Example 4.2 (ex:eikonal, Part 2)"
+    module: "PHarmonicPoly/TaylorEikonal.lean"
+    status: "proved_zero_axioms"
+    summary: "P(x, y) = Re((x + iy)^m) (m >= 3) satisfies the eikonal equation and has Delta_inf^N P in C^{m-3,1}(R^2), yet fails G | q and Corollary 4.1."
+
+  - lean: "PHarmonicPoly.theoremB_iff"
+    latex_ref: "Theorem B (avybc:thmb)"
+    module: "PHarmonicPoly/TheoremB.lean"
+    status: "proved_zero_axioms"
+    summary: "A real polynomial u of degree 2m in R^n (n >= 2, m >= 1) with highest homogeneous term c|x|^{2m} (c != 0) satisfies G(u) | q(u) iff u(x) = P(|x - a|^2)."
+
+  - lean: "PHarmonicPoly.theoremB_eval_iff"
+    latex_ref: "Theorem B (avybc:thmb, pointwise)"
+    module: "PHarmonicPoly/TheoremB.lean"
+    status: "proved_zero_axioms"
+    summary: "Pointwise evaluation form of Theorem B."
+
+  - lean: "PHarmonicPoly.theoremC_solution_radial"
+    latex_ref: "Theorem C (avybc:thmc, forward direction & radiality)"
+    module: "PHarmonicPoly/TheoremC.lean"
+    status: "proved_zero_axioms"
+    summary: "Every real polynomial Dirichlet solution u of the p-Poisson equation with f > 0 on a bounded domain Omega with connected boundary forces Omega = B_R(a), f(x) = P(|x - a|^2), p = 2k/(2k - 1) (k >= 2), and u(x) = U(|x - a|^2)."
+
+  - lean: "PHarmonicPoly.theoremC_iff"
+    latex_ref: "Theorem C (avybc:thmc)"
+    module: "PHarmonicPoly/TheoremC.lean"
+    status: "proved_zero_axioms"
+    summary: "On a bounded domain Omega in R^n (n >= 2) with connected boundary, 1 < p < inf, p != 2, and polynomial f > 0 in Omega, the p-Poisson Dirichlet problem -div(|nabla u|^{p-2} nabla u) = f in Omega, u = 0 on dOmega has a real polynomial solution iff Omega = B_R(a), f(x) = P(|x - a|^2), and p = 2k/(2k - 1) (k >= 2); moreover every polynomial solution is radial about a."
+
+  - lean: "PHarmonicPoly.theoremC_unique_on_ball"
+    latex_ref: "Theorem C (avybc:thmc, uniqueness on B_R(a))"
+    module: "PHarmonicPoly/TheoremC.lean"
+    status: "proved_zero_axioms"
+    summary: "Uniqueness of polynomial solutions of the p-Poisson Dirichlet problem on a ball B_R(a) via strict monotonicity of the p-Laplace flux."
